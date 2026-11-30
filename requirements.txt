@@ -1,0 +1,23 @@
+# Hand Gesture Recognition System - dependencies
+# Recommended: Python 3.11 or 3.12 (64-bit) on Windows 10/11.
+# MediaPipe and TensorFlow both publish wheels for these versions only
+# (not 3.13+). Ranges are used instead of hard pins so pip can resolve a
+# consistent set; if resolution fails see README -> Troubleshooting.
+
+numpy>=1.26,<3
+pandas>=2.2
+scikit-learn>=1.5
+joblib>=1.4
+opencv-contrib-python>=4.10   # MediaPipe depends on the contrib build; it provides the same `cv2` module as opencv-python
+mediapipe>=0.10.14
+Pillow>=10.4
+matplotlib>=3.9
+seaborn>=0.13
+requests>=2.32
+tqdm>=4.66
+kaggle>=1.6
+reportlab>=4.2
+
+# Needed only for the optional deep-learning models (CNN, MobileNetV2, LSTM, 1D-CNN).
+# CPU build; native Windows TensorFlow has no GPU support after 2.10 (use WSL2 for GPU).
+tensorflow>=2.16,<3

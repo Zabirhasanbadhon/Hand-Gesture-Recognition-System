@@ -1,0 +1,194 @@
+{
+  "schema_version": 2,
+  "created": "2026-11-30T19:03:24",
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.5",
+  "python_version": "3.12.10",
+  "classes": [
+    "Call Me",
+    "Closed Fist",
+    "OK Sign",
+    "Open Palm",
+    "Peace Sign",
+    "Pointing",
+    "Rock Sign",
+    "Three Fingers",
+    "Thumbs Down",
+    "Thumbs Up"
+  ],
+  "best_model": {
+    "name": "random_forest",
+    "file": "random_forest.pkl",
+    "kind": "sklearn",
+    "selected_by": "validation accuracy (ties: validation macro-F1)"
+  },
+  "models": {
+    "random_forest": {
+      "file": "random_forest.pkl",
+      "kind": "sklearn",
+      "image_size": null,
+      "signature": "e9943546de2de9e8",
+      "train_time_s": 0.6140264999994542,
+      "predict_ms_per_sample": 0.06801522934463285,
+      "validation": {
+        "accuracy": 0.9834862385321101,
+        "precision_macro": 0.9835271663321199,
+        "recall_macro": 0.9834178475943745,
+        "f1_macro": 0.9832707395778314,
+        "f1_weighted": 0.9834945630342184,
+        "log_loss": 0.0680330667971688,
+        "ece": 0.017767584097859283
+      },
+      "test": {
+        "accuracy": 0.9821215733015495,
+        "precision_macro": 0.9819337058290547,
+        "recall_macro": 0.9819367390902706,
+        "f1_macro": 0.9817798543792243,
+        "f1_weighted": 0.982098647450773,
+        "log_loss": 0.06395503180744443,
+        "ece": 0.011489868891537585
+      },
+      "reused": false,
+      "params": "{'bootstrap': True, 'ccp_alpha': 0.0, 'class_weight': 'balanced_subsample', 'criterion': 'gini', 'max_depth': None, 'max_features': 'sqrt', 'max_leaf_nodes': None, 'max_samples': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'n_estimators': 300, 'n_jobs': -1, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}"
+    },
+    "svm": {
+      "file": "svm.pkl",
+      "kind": "sklearn",
+      "image_size": null,
+      "signature": "5093dba1dd5e00f6",
+      "train_time_s": 0.4398798999900464,
+      "predict_ms_per_sample": 0.1074574311817099,
+      "validation": {
+        "accuracy": 0.9798165137614679,
+        "precision_macro": 0.9801154847104749,
+        "recall_macro": 0.9797928135420941,
+        "f1_macro": 0.9798598226590058,
+        "f1_weighted": 0.9798992756462481,
+        "log_loss": 0.1737766979252162,
+        "ece": 0.04877415719182623
+      },
+      "test": {
+        "accuracy": 0.9845053635280095,
+        "precision_macro": 0.9843577800736669,
+        "recall_macro": 0.9843775262038665,
+        "f1_macro": 0.9842984631338814,
+        "f1_weighted": 0.9845194187695805,
+        "log_loss": 0.12507631410227427,
+        "ece": 0.04041187394362608
+      },
+      "reused": false,
+      "params": "{'cv': [(array([   0,    1,    3, ..., 5467, 5468, 5469], shape=(3646,)), array([   2,    4,    6, ..., 5457, 5461, 5465], shape=(1824,))), (array([   2,    3,    4, ..., 5467, 5468, 5469], shape=(3646,)), array([   0,    1,    5, ..., 5462, 5464, 5466], shape=(1824,))), (array([   0,    1,    2, ..., 5464, 5465, 5466], shape=(3648,)), array([   3,   12,   14, ..., 5467, 5468, 5469], shape=(1822,)))], 'ensemble': 'auto', 'estimator': SVC(C=10.0, class_weight='balanced'), 'method': 'sigmoid', 'n_jobs': None}"
+    },
+    "knn": {
+      "file": "knn.pkl",
+      "kind": "sklearn",
+      "image_size": null,
+      "signature": "50c7ee31ac4dba20",
+      "train_time_s": 0.0009638999908929691,
+      "predict_ms_per_sample": 0.10764733944280466,
+      "validation": {
+        "accuracy": 0.981651376146789,
+        "precision_macro": 0.9818916227105454,
+        "recall_macro": 0.9817132760285942,
+        "f1_macro": 0.9816598113838104,
+        "f1_weighted": 0.9817003627866917,
+        "log_loss": 0.14119134506246891,
+        "ece": 0.01007746646637294
+      },
+      "test": {
+        "accuracy": 0.9809296781883194,
+        "precision_macro": 0.9809865139714464,
+        "recall_macro": 0.9808772769821192,
+        "f1_macro": 0.9806652209727812,
+        "f1_weighted": 0.9808795972595346,
+        "log_loss": 0.1923587781701719,
+        "ece": 0.013617340944332446
+      },
+      "reused": false,
+      "params": "{'algorithm': 'auto', 'leaf_size': 30, 'metric': 'minkowski', 'metric_params': None, 'n_jobs': -1, 'n_neighbors': 7, 'p': 2, 'weights': 'distance'}"
+    },
+    "decision_tree": {
+      "file": "decision_tree.pkl",
+      "kind": "sklearn",
+      "image_size": null,
+      "signature": "c2ba38873035cd04",
+      "train_time_s": 0.31175189999339636,
+      "predict_ms_per_sample": 0.004028807337600909,
+      "validation": {
+        "accuracy": 0.9779816513761468,
+        "precision_macro": 0.9780440760828049,
+        "recall_macro": 0.9778972326397973,
+        "f1_macro": 0.9778603153933784,
+        "f1_weighted": 0.9779578173795331,
+        "log_loss": 0.10422375780885286,
+        "ece": 0.02268621365770919
+      },
+      "test": {
+        "accuracy": 0.9809296781883194,
+        "precision_macro": 0.9809887138319517,
+        "recall_macro": 0.9807900171261614,
+        "f1_macro": 0.9806831274812243,
+        "f1_weighted": 0.9809795975225964,
+        "log_loss": 0.09902492901450384,
+        "ece": 0.025155265384435337
+      },
+      "reused": false,
+      "params": "{'cv': [(array([   0,    1,    3, ..., 5467, 5468, 5469], shape=(3646,)), array([   2,    4,    6, ..., 5457, 5461, 5465], shape=(1824,))), (array([   2,    3,    4, ..., 5467, 5468, 5469], shape=(3646,)), array([   0,    1,    5, ..., 5462, 5464, 5466], shape=(1824,))), (array([   0,    1,    2, ..., 5464, 5465, 5466], shape=(3648,)), array([   3,   12,   14, ..., 5467, 5468, 5469], shape=(1822,)))], 'ensemble': 'auto', 'estimator': DecisionTreeClassifier(class_weight='balanced', max_depth=18,\n                       min_samples_leaf=3, random_state=42), 'method': 'sigmoid', 'n_jobs': None}"
+    },
+    "mlp": {
+      "file": "mlp.pkl",
+      "kind": "sklearn",
+      "image_size": null,
+      "signature": "40262d81602b21ea",
+      "train_time_s": 3.6432428999978583,
+      "predict_ms_per_sample": 0.002063669711821328,
+      "validation": {
+        "accuracy": 0.9798165137614679,
+        "precision_macro": 0.9796386031015178,
+        "recall_macro": 0.9799746317239123,
+        "f1_macro": 0.9796362465161211,
+        "f1_weighted": 0.9798371787251244,
+        "log_loss": 0.1177530437707901,
+        "ece": 0.014736107839356914
+      },
+      "test": {
+        "accuracy": 0.9821215733015495,
+        "precision_macro": 0.9822622035566042,
+        "recall_macro": 0.9819935330152756,
+        "f1_macro": 0.9820448737205713,
+        "f1_weighted": 0.9821320480748739,
+        "log_loss": 0.09892343729734421,
+        "ece": 0.014982665608125308
+      },
+      "reused": false,
+      "params": "{'activation': 'relu', 'alpha': 0.001, 'batch_size': 'auto', 'beta_1': 0.9, 'beta_2': 0.999, 'early_stopping': False, 'epsilon': 1e-08, 'hidden_layer_sizes': (256, 128), 'learning_rate': 'constant', 'learning_rate_init': 0.001, 'max_fun': 15000, 'max_iter': 400, 'momentum': 0.9, 'n_iter_no_change': 10, 'nesterovs_momentum': True, 'power_t': 0.5, 'random_state': 42, 'shuffle': True, 'solver': 'adam', 'tol': 0.0001, 'validation_fraction': 0.1, 'verbose': False, 'warm_start': False}"
+    }
+  },
+  "feature_version": 1,
+  "n_features": 104,
+  "data_signature": "613ae151c334f409",
+  "mirror_augmentation": true,
+  "landmark_extraction": {
+    "max_image_side": 960,
+    "min_detection_confidence": 0.5,
+    "min_hand_presence_confidence": 0.5,
+    "min_hand_score": 0.6,
+    "model": "hand_landmarker.task/float16/1",
+    "num_hands": 1
+  },
+  "datasets": [
+    "hagrid"
+  ],
+  "hagrid_source": "per_class",
+  "samples": {
+    "train": 5470,
+    "val": 545,
+    "test": 839
+  },
+  "n_images_in_manifest": 4500,
+  "n_landmark_sets": 4119,
+  "preprocessing": {
+    "scaler": "StandardScaler fitted on training split",
+    "normalisation": "wrist-centred, divided by wrist->middle-MCP distance"
+  }
+}
