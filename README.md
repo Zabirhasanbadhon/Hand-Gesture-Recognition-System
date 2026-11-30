@@ -426,7 +426,7 @@ Potential enhancements for future versions:
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
 **ZaBir Hasan**
 
